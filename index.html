@@ -1,50 +1,95 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>הודעת סגירה</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132640">
+<meta name="description" content="ספר החוקים והנהלים הרשמי של מערך K9 במשטרת לוס סנטוס — PRRP POLICE K9">
+<title>ספר החוקים והנהלים הרשמי — מערך K9 | PRRP</title>
+<style>
+:root{color-scheme:light;--navy:#142a46;--navy2:#233f60;--blue:#24548a;--gold:#b78b45;--ink:#223046;--muted:#59687a;--line:#dbe2eb;--paper:#fff;--bg:#edf1f6;--soft:#f5f7fa;--warn:#fff8e8;--warnline:#c28d36;--info:#edf5ff;--infoline:#3a75af;--shadow:0 12px 42px #142a460b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Segoe UI',Arial,Tahoma,sans-serif;line-height:1.75;font-size:16px}button,input{font:inherit}a{color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px} .skip{position:fixed;top:-100px;right:16px;background:white;color:#142a46;padding:10px;z-index:100}.skip:focus{top:8px}.topbar{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}.topinner{max-width:1440px;margin:auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand strong{display:block;font-size:15px;line-height:1.4}.brand small{display:block;font-size:11px;letter-spacing:1.5px;color:#c6d2e2}.mark{width:45px;height:51px;flex:none;color:#dfbf83}.actions{display:flex;gap:8px}.btn{background:transparent;color:inherit;border:1px solid #ffffff38;padding:7px 13px;border-radius:5px;display:inline-flex;gap:7px;align-items:center;justify-content:center;font-size:13px;white-space:nowrap}.btn:hover{background:#ffffff14}.btn svg{width:16px;height:16px}.layout{max-width:1320px;margin:0 auto;padding:30px 28px 60px;display:grid;grid-template-columns:275px minmax(0,1fr);gap:26px;align-items:start}.sidebar{position:sticky;top:100px;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:20px;max-height:calc(100vh - 120px);overflow:auto}.sidebar h2{font-size:15px;margin:0 0 12px;color:var(--navy)}.search{display:block;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:5px;background:var(--soft);color:var(--ink);font-size:13px}.search-status{font-size:12px;color:var(--muted);min-height:20px;margin:5px 0}.toc{list-style:none;padding:0;margin:0}.toc a{display:flex;align-items:baseline;gap:9px;text-decoration:none;padding:10px 8px;border-radius:4px;border-right:3px solid transparent;font-size:13px;line-height:1.5;color:var(--muted)}.toc a:hover,.toc a.active{background:var(--soft);color:var(--blue);border-right-color:var(--gold)}.num{font-size:11px;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums;min-width:19px}.sidefoot{border-top:1px solid var(--line);padding-top:14px;margin-top:14px;font-size:11px;color:var(--muted)}main{min-width:0}.cover{background:var(--navy);color:white;padding:48px 44px 36px;border-radius:8px 8px 0 0;position:relative;overflow:hidden;border-bottom:4px solid var(--gold)}.cover:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(130deg,transparent 45%,#ffffff06 45%,#ffffff06 46%,transparent 46%,transparent 55%,#ffffff05 55%,#ffffff05 56%,transparent 56%)}.cover-content{position:relative}.eyebrow{font-size:12px;letter-spacing:2px;color:#dcbf89;font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:2px;background:var(--gold)}.cover h1{font-size:clamp(30px,5vw,48px);line-height:1.22;margin:19px 0 9px;letter-spacing:-.7px}.cover .subtitle{font-size:20px;color:#d9e3f0;margin:0}.cover .description{font-size:15px;color:#c4d0df;margin:8px 0 30px}.cover .cover-emblem{position:absolute;left:15px;top:5px;width:106px;height:118px;opacity:.16;pointer-events:none}.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #ffffff24;padding-top:19px;margin:0}.meta div{min-width:0}.meta dt{font-size:11px;color:#b9c9dc;margin-bottom:3px}.meta dd{margin:0;font-weight:600;font-size:14px;overflow-wrap:anywhere}.document{background:var(--paper);border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;padding:32px 44px;box-shadow:var(--shadow)}.doc-label{font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:12px;display:flex;justify-content:space-between;gap:10px}.chapter{padding:29px 0 22px;border-bottom:1px solid var(--line);scroll-margin-top:12px}.chapter:last-of-type{border-bottom:0}.chapter-heading{display:flex;align-items:flex-start;gap:12px;margin:0 0 24px;color:var(--navy);font-size:23px;line-height:1.4}.chapter-index{display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:white;border-bottom:3px solid var(--gold);font-size:15px;min-width:35px;height:35px;border-radius:3px;flex:none}.chapter h3{color:var(--blue);font-size:17px;margin:23px 0 7px;line-height:1.5}.chapter p{margin:0 0 12px}.chapter ul,.chapter ol{padding-right:24px;margin:8px 0 16px}.chapter li{margin:5px 0}.callout{padding:14px 17px;margin:16px 0;border:1px solid var(--line);border-right-width:4px;border-radius:4px;font-size:14px}.callout strong:first-child{display:block;margin-bottom:4px}.warning{background:var(--warn);border-right-color:var(--warnline)}.warning strong:first-child{color:#805715}.info{background:var(--info);border-right-color:var(--infoline)}.info strong:first-child{color:var(--blue)}.rp-cmd{display:inline-block;max-width:100%;overflow-wrap:anywhere;background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:5px 10px;font-family:Consolas,monospace;font-size:14px;direction:rtl;unicode-bidi:isolate}.doc-footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:16px;padding-top:18px;color:var(--muted);font-size:12px}.empty{padding:35px 0;text-align:center;color:var(--muted)}[hidden]{display:none!important}.mobile-toc{display:none}.backtop{position:fixed;left:20px;bottom:20px;background:var(--navy);color:white;border:1px solid #ffffff30;border-radius:6px;width:43px;height:43px;box-shadow:0 4px 20px #0002;z-index:9;font-size:22px}.print-toc{display:none}
+body.dark{color-scheme:dark;--bg:#101722;--paper:#182332;--ink:#e1e8f2;--muted:#a5b4c7;--line:#344153;--soft:#222f40;--blue:#9dc4f1;--navy:#101e30;--warn:#352b1a;--warnline:#d2a351;--info:#1a3047;--infoline:#729fd0;--shadow:none}body.dark .chapter-heading,body.dark .sidebar h2{color:#dce9f9}body.dark .warning strong:first-child{color:#e8bc6b}
+@media(max-width:900px){.layout{display:block;padding:16px 16px 40px}.sidebar{position:static;max-height:none;margin-bottom:16px;display:none}.sidebar.open{display:block}.mobile-toc{display:inline-flex}.cover{padding:35px 28px 28px}.document{padding:23px 28px}.meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.topinner{padding:10px 16px}.cover .cover-emblem{width:85px;height:96px}.chapter-heading{font-size:21px}}
+@media(max-width:480px){.layout{padding:10px 8px 30px}.topinner{padding:9px 10px;gap:8px}.brand{gap:7px}.brand .mark{width:33px;height:40px}.brand strong{font-size:12px}.brand small{font-size:9px}.actions{gap:5px}.btn{padding:7px 9px}.btn .action-text{display:none}.cover{padding:28px 18px 22px}.cover .subtitle{font-size:17px}.cover .description{font-size:13px}.cover .cover-emblem{display:none}.document{padding:15px 17px}.chapter-heading{font-size:19px}.chapter h3{font-size:16px}.chapter{padding:23px 0 17px}.doc-footer{display:block}.backtop{left:10px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A4;margin:18mm 15mm 18mm} @media print{body,body.dark{color:#223046!important;background:white!important;font-size:10.5pt;line-height:1.55;--ink:#223046;--muted:#59687a;--line:#dbe2eb;--soft:#f5f7fa;--navy:#142a46;--blue:#24548a;--warn:#fff8e8;--info:#edf5ff;--warnline:#c28d36;--infoline:#3a75af;-webkit-print-color-adjust:exact;print-color-adjust:exact}.topbar,.sidebar,.backtop,.skip,.empty{display:none!important}.layout{display:block;max-width:none;margin:0;padding:0}.cover{min-height:245mm;border-radius:0;display:flex;align-items:center;justify-content:center;text-align:center;break-after:page;padding:20mm;background:#142a46!important}.cover .cover-emblem{position:static;display:block;opacity:1;width:80px;height:90px;margin:0 auto 25px}.eyebrow{justify-content:center}.eyebrow:before{display:none}.cover h1{font-size:33pt}.meta{grid-template-columns:repeat(2,1fr);text-align:right}.document{padding:0;border:0;box-shadow:none}.print-toc{display:block;break-inside:avoid;border-bottom:1px solid #dbe2eb;padding:0 0 15px;margin-bottom:15px}.print-toc li{margin:4px 0}.chapter,.chapter[hidden]{display:block!important;padding:12px 0 10px;break-inside:auto}.chapter-heading,body.dark .chapter-heading{font-size:16pt;color:#142a46;break-after:avoid;margin-bottom:10px}.chapter h3{font-size:12pt;break-after:avoid;margin:15px 0 5px}.chapter-index{font-size:12pt;min-width:27px;height:27px}.chapter p,.chapter li{orphans:3;widows:3}.callout{break-inside:avoid;font-size:10pt}.doc-label,.doc-footer{font-size:9pt}.doc-footer{display:flex}.rp-cmd{font-size:10pt}body.dark .warning strong:first-child{color:#805715}}
+</style>
 </head>
-<body class="bg-gray-950 text-white min-h-screen flex flex-col justify-between items-center p-6 selection:bg-red-600 selection:text-white">
-
-    <header class="w-full max-w-4xl text-center py-6">
-        <span class="text-xs uppercase tracking-widest text-red-500 font-bold bg-red-950/50 px-4 py-1.5 rounded-full border border-red-800/30">הודעת מערכת</span>
-    </header>
-
-    <main class="w-full max-w-4xl flex-1 flex flex-col items-center justify-center text-center px-4">
-        <div class="space-y-6">
-            <h1 class="text-4xl sm:text-6xl md:text-7xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-orange-500 drop-shadow-lg leading-tight">
-                אכלתם זיין אין יותר אתר
-            </h1>
-            
-            <div class="pt-4 flex justify-center">
-                <img src="https://cdn.discordapp.com/attachments/1523620295502463058/1561840724058701824/image.png?ex=6ad7d106&is=6ad67f86&hm=bbf544156d5d497a09d31b3d507319061ad58f1277b64a3ad59b1f3ae3fcf95e&" 
-                     alt="תמונה" 
-                     class="max-w-full h-auto max-h-80 rounded-2xl shadow-2xl border border-gray-800 object-contain"
-                     onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/ffffff?text=Image+Not+Found';">
-            </div>
-
-            <p class="text-gray-400 text-lg sm:text-xl max-w-xl mx-auto">
-                האתר נסגר לצמיתות. אין טעם לחפש פה יותר מדי.
-            </p>
-        </div>
-    </main>
-
-    <footer class="w-full max-w-4xl text-center py-6 flex flex-col items-center justify-center space-y-4">
-        <a href="https://youtu.be/DLzxrzFCyOs?si=bhl1Q-4_6aomxOgP" target="_blank" rel="noopener noreferrer" 
-           class="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-lg rounded-2xl shadow-xl shadow-red-900/30 transform transition hover:-translate-y-0.5 active:translate-y-0">
-            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            שיר הפרידה הרשמי
-        </a>
-        <p class="text-xs text-gray-600">כל הזכויות שמורות לאף אחד © 2026</p>
-    </footer>
-
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="topbar"><div class="topinner">
+<a class="brand" href="#top" aria-label="חזרה לראש המסמך"><svg class="mark" viewBox="0 0 64 72" fill="none" aria-hidden="true"><path d="M32 3 59 12v23c0 15-12 26-27 34C17 61 5 50 5 35V12Z" stroke="currentColor" stroke-width="2.5"/><path d="M32 9 53 16v19c0 12-10 21-21 28-11-7-21-16-21-28V16Z" stroke="currentColor" opacity=".55"/><text x="32" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="currentColor">K9</text></svg><div><strong>משטרת לוס סנטוס</strong><small dir="ltr">PRRP POLICE K9</small></div></a>
+<div class="actions"><button class="btn mobile-toc" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="תוכן עניינים"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="action-text">פרקים</span></button><button class="btn" id="themeBtn" aria-label="שינוי ערכת צבעים" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1 9 9 0 1 0 20.9 13.3Z"/></svg><span class="action-text" id="themeText">מצב כהה</span></button><button class="btn" id="printBtn" aria-label="הדפסה או שמירה כ-PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z"/></svg><span class="action-text">הדפסה / PDF</span></button></div></div></header>
+<div class="layout" id="top">
+<aside class="sidebar" id="sidebar"><nav aria-label="תוכן עניינים"><h2>תוכן עניינים</h2><input class="search" id="search" type="search" placeholder="חיפוש בנהלים..." aria-label="חיפוש בנהלים"><div class="search-status" id="searchStatus" role="status"></div><ol class="toc" id="toc">
+<li><a href="#ch1"><span class="num">01</span> מבוא, מטרות וכללי יסוד</a></li>
+<li><a href="#ch2"><span class="num">02</span> אחריות ה-Handler, מדדים וכשירות</a></li>
+<li><a href="#ch3"><span class="num">03</span> חיפושים ודרישת חשד סביר</a></li>
+<li><a href="#ch4"><span class="num">04</span> נוהל Tackle וזמני המתנה</a></li>
+<li><a href="#ch5"><span class="num">05</span> נוהל Attack ופתיחה באש</a></li>
+<li><a href="#ch6"><span class="num">06</span> כניסה למבנים, מרדפים ובטיחות הכלב</a></li>
+<li><a href="#ch7"><span class="num">07</span> נוהל מחסום פה ופעולות RP</a></li>
+<li><a href="#ch8"><span class="num">08</span> איסורים מיוחדים</a></li>
+<li><a href="#ch9"><span class="num">09</span> הפרות, משמעת, שלילת הסמכה ו-Blacklist</a></li>
+</ol></nav><div class="sidefoot">PRRP POLICE K9 · גרסה 1.0<br>מסמך נהלים למערך במסגרת RP</div></aside>
+<main id="main">
+<section class="cover" aria-labelledby="cover-title"><div class="cover-content">
+<svg class="cover-emblem" viewBox="0 0 64 72" fill="none" aria-hidden="true"><path d="M32 3 59 12v23c0 15-12 26-27 34C17 61 5 50 5 35V12Z" stroke="#dfbf83" stroke-width="2.5"/><path d="M32 9 53 16v19c0 12-10 21-21 28-11-7-21-16-21-28V16Z" stroke="#dfbf83" opacity=".7"/><text x="32" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#dfbf83">K9</text></svg>
+<div class="eyebrow"><bdi>PRRP POLICE K9</bdi></div><h1 id="cover-title">ספר החוקים והנהלים הרשמי</h1><p class="subtitle">משטרת לוס סנטוס | מערך ה-K9 הרשמי</p><p class="description">מדריך מבצעי, חוקי ומשמעתי למפעילים ומפקדים</p>
+<dl class="meta"><div><dt>מנהל המערך</dt><dd><bdi>Jayden Brooks</bdi></dd></div><div><dt>גרסת מסמך</dt><dd>1.0</dd></div><div><dt>תאריך עדכון</dt><dd><bdi>9.9.2026</bdi></dd></div><div><dt>ארגון</dt><dd><bdi>PRRP POLICE K9</bdi></dd></div></dl></div></section>
+<article class="document"><div class="doc-label"><span>משטרת לוס סנטוס | מערך K9</span><span>ספר הנהלים הרשמי</span></div><nav class="print-toc" aria-label="תוכן עניינים להדפסה"><h2>תוכן עניינים</h2><ol id="printToc"></ol></nav><div id="empty" class="empty" hidden>לא נמצאו פרקים התואמים לחיפוש. נסו מונח אחר.</div>
+<section class="chapter" id="ch1"><h2 class="chapter-heading"><span class="chapter-index">01</span> מבוא, מטרות וכללי יסוד</h2>
+<h3>1.1 מטרת ספר הנהלים והוראות תחולה</h3><p>ספר נהלים זה נועד להסדיר ולהגדיר את מסגרת ההפעלה, הפיקוח וההתנהלות של כלבי השירות (K9) במשטרת לוס סנטוס. הוראות מסמך זה תקפות ומחייבות לגבי מועמדים להסמכה, שוטרים בהכשרה, מפעילים מוסמכים (K9 Handlers) והסגל המפקד.</p>
+<h3>1.2 תפקיד ה-K9 ככלי משטרתי מסייע</h3><p>כלב ה-K9 מהווה אמצעי משטרתי מסייע בלבד ולא כלי תקיפה אוטומטי. הכלב נועד לאתר ממצאים, לגילוי חומרים אסורים, לסיוע בלכידת חשודים נמלטים ולהגברת בטיחות הכוחות בשטח.</p>
+<div class="callout info"><strong>הבהרה מבצעית</strong>ה-K9 אינו מחליף את שיקול הדעת המבצעי של השוטר, אינו מהווה תחליף לנהלי המעצר הרגילים ואינו פוטר את השוטר מציות לחוק ולנהלי המשמעת המשטרתיים.</div>
+<h3>1.3 עקרון ה-RP וההיגיון המבצעי</h3><p>הפעלת ה-K9 חייבת להתבצע תוך שמירה על רמת Roleplay (RP) גבוהה, אמינות והיגיון מבצעי מציאותי. חל איסור מוחלט לנצל מכניקות משחק או יכולות מערכתיות של ה-K9 כדי להשיג יתרון טקטי בלתי הוגן.</p></section>
+<section class="chapter" id="ch2"><h2 class="chapter-heading"><span class="chapter-index">02</span> אחריות ה-Handler, מדדים וכשירות</h2>
+<h3>2.1 אחריות ישירה ושליטה</h3><p>ה-K9 Handler נושא באחריות מלאה, ישירה ובלעדית על מעשיו, תנועותיו והתנהגותו של ה-K9 הצמוד אליו בכל עת. כל פעולה של הכלב נחשבת כאילו בוצעה בהוראתו הישירה של המפעיל. החובות כוללות:</p><ul><li>שמירה על שליטה רציפה בכלב במהלך משמרת ובשגרה.</li><li>וידוא שהכלב אינו פועל באופן עצמאי ללא פקודה מפורשת.</li><li>אחריות מלאה על בטיחות הכלב ורווחתו בזמן הפעילות ולאחריה.</li></ul>
+<h3>2.2 אחריות על מדדי ה-K9 (Stats)</h3><p>ה-Handler אחראי באופן אישי למעקב, תחזוקה ודאגה שוטפת למדדיו הפיזיים והמבצעיים של ה-K9 בכל עת:</p><ul><li><strong>Health</strong> (בריאות פיזית)</li><li><strong>Hunger</strong> (רמת רעב)</li><li><strong>Thirst</strong> (רמת צמא)</li><li><strong>Stamina</strong> (סיבולת)</li><li><strong>Smell</strong> (חוש ריח)</li><li><strong>Attack</strong> (עוצמת תקיפה)</li><li><strong>Defense</strong> (רמת הגנה)</li></ul>
+<div class="callout warning"><strong>אזהרת כשירות</strong>חל איסור לעלות למשמרת או לצאת לפעילות מבצעית כאשר הכלב סובל מליקוי במדדים, לרבות רעב, צמא, עייפות קשה או פציעה לא מטופלת.</div>
+<h3>2.3 אימונים וכשירות מבצעית</h3><p>כדי לשמור על כשירות מבצעית ותיאום מלא בין ה-Handler ל-K9, חלות חובות האימון הבאות:</p><ol><li><strong>אימון אישי שבועי:</strong> ה-Handler מחויב לבצע לפחות <strong>30 דקות אימון אישי</strong> עם ה-K9 שלו בכל שבוע.</li><li><strong>אימוני רענון מערכתיים:</strong> בנוסף לאימון השבועי, מתקיימים אימוני רענון של מערך ה-K9 אחת לשבועיים עד שלושה. השתתפות באימונים אלו היא חובה.</li></ol><div class="callout info"><strong>הבהרה</strong>יש להבדיל בין חובת האימון השבועי האישי (באחריות ה-Handler) לבין אימוני הרענון התקופתיים (באחריות סגל המערך).</div></section>
+<section class="chapter" id="ch3"><h2 class="chapter-heading"><span class="chapter-index">03</span> חיפושים ודרישת חשד סביר</h2>
+<h3>3.1 סוגי החיפוש המורשים</h3><p>ה-K9 מוסמך לבצע שלושה סוגי חיפוש עיקריים בלבד:</p><ul><li><strong>Search Person:</strong> חיפוש על גופו או בחפציו של חשוד.</li><li><strong>Search Car:</strong> חיפוש בתוך רכב או בסביבתו הקרובה.</li><li><strong>Search Area:</strong> חיפוש במרחב פתוח או סגור לאיתור חפצים או אמצעים אסורים.</li></ul>
+<h3>3.2 דרישת חשד סביר (Reasonable Suspicion)</h3><p>חובה מוחלטת: אסור להשתמש ב-K9 לצורך ביצוע Search Person, Search Car או Search Area ללא קיומו של <strong>Reasonable Suspicion (חשד סביר)</strong> מבוסס.</p><div class="callout warning"><strong>אזהרה חמורה — חיפוש בלתי חוקי</strong>חיפוש באמצעות K9 המתבצע ללא חשד סביר נחשב לחיפוש בלתי חוקי ומהווה הפרה חמורה של נהלי מערך K9.</div></section>
+<section class="chapter" id="ch4"><h2 class="chapter-heading"><span class="chapter-index">04</span> נוהל Tackle וזמני המתנה</h2>
+<h3>4.1 תנאי הפעלת Tackle</h3><p>פעולת Tackle נועדה להפלת חשוד ועיכוב התקדמותו במהלך מנוסה, ללא כוונת תקיפה קטלנית. מותר להשתמש ב-Tackle אך ורק כאשר קיימת הצדקה מבצעית, כגון מרדף רגלי אחר חשוד שמתנגד, אינו נשמע להוראות ומנסה להימלט ממעצר חוקי.</p>
+<h3>4.2 חובת Cooldown ב-Tackle</h3><p>כדי למנוע ניצול לרעה של מכניקת המשחק ולשמור על היגיון מבצעי ו-RP אמין:</p><div class="callout warning"><strong>אזהרת המתנה חובה (Cooldown)</strong>קיימת המתנת חובה של <strong>לפחות 2 דקות</strong> בין ביצוע Tackle אחד לביצוע ה-Tackle הבא. חל איסור מוחלט לבצע Tackle ברציפות או בהפרש זמן הקצר מ-2 דקות.</div></section>
+<section class="chapter" id="ch5"><h2 class="chapter-heading"><span class="chapter-index">05</span> נוהל Attack ופתיחה באש</h2>
+<h3>5.1 מהות פעולת Attack</h3><p>הפעלת Attack מהווה שימוש בכוח פוגעני ומתמשך. Attack אינו כלי לעצירת כל חשוד, והשימוש בו מחייב הצדקה מבצעית וחוקית כבדת משקל.</p>
+<h3>5.2 נוהל פתיחה באש — אמצעי, כוונה ויכולת</h3><p>הפעלת פקודת Attack נסמכת באופן ישיר על נוהל פתיחה באש, הדורש התקיימות מצטברת של שלושת התנאים הבאים:</p><ul><li><strong>אמצעי:</strong> החשוד מחזיק בכלי נשק חם או קר.</li><li><strong>כוונה:</strong> קיומה של כוונה מיידית לפגוע בשוטר, בשוטרים נוספים או באזרחים.</li><li><strong>יכולת:</strong> לחשוד יש את היכולת הפיזית לממש את הפגיעה באופן מיידי (לדוגמה: החשוד מכוון נשק חם לעבר שוטרים או יורה עליהם).</li></ul><div class="callout warning"><strong>איסור תקיפה</strong>אין להשתמש ב-Attack נגד אדם שנכנע, אדם שנמצא בשליטת השוטרים, או אדם שאינו מהווה סכנה המצדיקה שימוש ברמת כוח זו.</div>
+<h3>5.3 דגש למצבי מרדף רכב וגלגלים</h3><p>במידה ואתם בעצירה שגרתית ואין לידכם ניידת / אופנוע / מסוק, והרכב שנעצר פותח במרדף, יש אפשרות להשתמש בכלב לביצוע Tackle. אם לאחר מכן החשוד פורק מהרכב ומבצע מרדף רגלי, השימוש ב-K9 יתבצע בהתאם לנהלי Tackle.</p></section>
+<section class="chapter" id="ch6"><h2 class="chapter-heading"><span class="chapter-index">06</span> כניסה למבנים, מרדפים ובטיחות הכלב</h2>
+<h3>6.1 סריקת מבנים והערכת מצב</h3><p>לפני כניסה למבנה או לאזור בסיכון, נדרש ה-Handler לבצע הערכת מצב של הסיכונים והאיומים בשטח. חל איסור לשלוח K9 ראשון אל תוך מבנה או חדר שאינו סרוק באופן אוטומטי כאשר קיים חשש לחשוד חמוש.</p>
+<h3>6.2 התנהלות במרדפים</h3><ul><li>אין להשתמש ב-K9 באופן אוטומטי בכל מרדף.</li><li>במרדף רגלי, ה-K9 משמש לצמצום פערים ועצירת החשוד באמצעות Tackle (בכפוף לזמן ה-Cooldown).</li><li>ברגע שהחשוד עוצר, נכנע או מביע כוונה ברורה להיכנע — חובה לקרוא ל-K9 מיד בחזרה ולחדול מכל פעולה.</li></ul>
+<h3>6.3 הגנת הכלב ואיסור ניצול לרעה</h3><div class="callout warning"><strong>איסור סיכון מיותר</strong>חל איסור מוחלט להשתמש ב-K9 כ"פיתיון", כבדיקת שטח לספיגת ירי, או כ"מגן אנושי". ה-K9 הוא משאב יקר ערך שיש לשמור על חייו ובטיחותו.</div></section>
+<section class="chapter" id="ch7"><h2 class="chapter-heading"><span class="chapter-index">07</span> נוהל מחסום פה (Muzzle) ופעולות RP</h2>
+<h3>7.1 חובת מחסום פה בשגרה</h3><p>ה-K9 חייב להיות מצויד במחסום פה בכל עת במהלך סיורים, שהייה בתחנה, נסיעה בניידת ושגרה מבצעית.</p>
+<h3>7.2 הסרה והחזרה באירוע מבצעי</h3><p>כאשר אירוע מבצעי מחייב זאת (כגון מרדף רגלי המצריך Tackle), מותר להסיר את המחסום תוך ביצוע פעולת RP מתאימה:</p><p><code class="rp-cmd"><bdi dir="ltr">/me</bdi> מוריד את מחסום הפה מה-K9</code></p><div class="callout info"><strong>חובת החזרת מחסום הפה</strong>בסיום האירוע המבצעי, חובה מוחלטת להחזיר את המחסום באמצעות פעולת RP:<br><code class="rp-cmd"><bdi dir="ltr">/me</bdi> מחזיר את מחסום הפה ל-K9</code></div></section>
+<section class="chapter" id="ch8"><h2 class="chapter-heading"><span class="chapter-index">08</span> איסורים מיוחדים (Special Restrictions)</h2>
+<h3>8.1 איסורים מחייבים במערך</h3><ol><li><strong>No Petting:</strong> חל איסור מוחלט לאפשר לאזרחים או לשוטרים שאינם ה-Handler הרשמי ללטף את ה-K9 בזמן תפקיד ומשמרת.</li><li><strong>Abandoning K9:</strong> איסור מוחלט על נטישת ה-K9 או השארתו ללא השגחה בצורה שאינה מוצדקת מבצעית.</li><li><strong>חיפוש ללא חשד סביר:</strong> איסור על ביצוע Search מכל סוג ללא Reasonable Suspicion.</li><li><strong>שימוש לא מוצדק ב-Tackle / Attack:</strong> איסור הפעלה ללא הצדקה חוקית ומבצעית, או תוך הפרת Cooldown.</li><li><strong>שימוש כפיתיון / מגן אנושי:</strong> איסור לסכן את הכלב ללא צורך מבצעי חוקי.</li></ol></section>
+<section class="chapter" id="ch9"><h2 class="chapter-heading"><span class="chapter-index">09</span> הפרות, משמעת, שלילת הסמכה ו-Blacklist</h2>
+<h3>9.1 משמעות הפרת הנהלים</h3><p>הפרת נהלי מערך ה-K9 נחשבת להפרת משמעת ופקודות חמורה. המערך רואה בחומרה רבה כל חריגה מהוראות ספר זה.</p>
+<h3>9.2 סנקציות וסמכות ענישה</h3><p>במקרה של הפרת חוקי המערך, יופעלו הסנקציות הבאות:</p><ol><li><strong>שלילת הסמכת ה-K9</strong> של ה-Handler באופן מיידי.</li><li><strong>כניסה ל-Blacklist של מערך K9 למשך חודשיים (2 חודשים)</strong>.</li></ol><div class="callout warning"><strong>סמכות ענישה בלעדית</strong>החלטת הענישה והסנקציות נמצאת בסמכותו הבלעדית של <strong>K9 Manager</strong>, אשר יעביר את הטיפול וההחלטה למפקדים הרלוונטיים בהתאם לצורך.</div></section>
+<footer class="doc-footer"><span>ספר החוקים והנהלים הרשמי — מערך K9 | גרסה 1.0</span><span>משטרת לוס סנטוס · PRRP</span></footer></article></main></div>
+<button class="backtop" id="backTop" aria-label="חזרה לראש העמוד" hidden>↑</button>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), chapters=[...document.querySelectorAll('.chapter')],links=[...document.querySelectorAll('#toc a')];
+$('printToc').innerHTML=$('toc').innerHTML;
+function theme(dark){document.body.classList.toggle('dark',dark);$('themeBtn').setAttribute('aria-pressed',String(dark));$('themeText').textContent=dark?'מצב בהיר':'מצב כהה';$('themeBtn').setAttribute('aria-label',dark?'מעבר למצב בהיר':'מעבר למצב כהה');}
+try{theme(localStorage.getItem('prrp-k9-theme')==='dark')}catch(e){theme(false)}
+$('themeBtn').addEventListener('click',()=>{const dark=!document.body.classList.contains('dark');theme(dark);try{localStorage.setItem('prrp-k9-theme',dark?'dark':'light')}catch(e){}});
+$('printBtn').addEventListener('click',()=>window.print());
+function menu(open){$('sidebar').classList.toggle('open',open);$('menuBtn').setAttribute('aria-expanded',String(open));}
+$('menuBtn').addEventListener('click',()=>menu(!$('sidebar').classList.contains('open')));
+const normalize=s=>s.toLowerCase().normalize('NFKC').replace(/[\u0591-\u05C7]/g,'').replace(/[–—־]/g,'-').trim();
+$('search').addEventListener('input',()=>{const q=normalize($('search').value), words=q.split(/\s+/).filter(Boolean);let count=0;chapters.forEach((ch,i)=>{const hay=normalize(ch.textContent),match=words.every(w=>hay.includes(w));ch.hidden=!match;links[i].parentElement.hidden=!match;if(match)count++});$('empty').hidden=count!==0;$('searchStatus').textContent=q?`נמצאו ${count} מתוך ${chapters.length} פרקים`:'';updateScroll()});
+links.forEach(link=>link.addEventListener('click',()=>{if(window.matchMedia('(max-width:900px)').matches)menu(false)}));
+$('backTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}));
+function updateScroll(){let active=null;chapters.forEach(ch=>{if(!ch.hidden&&ch.getBoundingClientRect().top<=145)active=ch.id});links.forEach(link=>{const yes=link.hash==='#'+active;link.classList.toggle('active',yes);if(yes)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')});$('backTop').hidden=window.scrollY<400;}
+window.addEventListener('scroll',updateScroll,{passive:true});window.addEventListener('resize',updateScroll);updateScroll();
+})();
+</script>
 </body>
 </html>
